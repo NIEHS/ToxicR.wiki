@@ -1,3 +1,19 @@
 # Welcome to the ToxicR wiki!
 
 The following pages describe how to install and use the ToxicR package. 
+
+
+## Citing ToxicR
+
+ToxicR is built upon various methodologies that are described in the literature. As it is a constant developing package, this section will change as we add new functionality. 
+
+### To Cite the Package
+
+
+### To Cite the Dose Response Methods
+
+Wheeler, M.W., Blessinger, T., Shao, K., Allen, B.C., Olszyk, L., Davis, J.A. and Gift, J.S., 2020. Quantitative Risk Assessment:
+Developing a Bayesian Approach to Dichotomous Dose–Response Uncertainty. Risk Analysis, 40(9), pp.1706-1722.
+
+Wheeler, M.W. Cortinas,J. Aerts, M. Gift, J.S. Davis J.A., 2022. Continuous Model Averaging for Benchmark Dose Analysis: Averaging Over
+Distributional Forms. Resubmitted to Environmetrics. 
