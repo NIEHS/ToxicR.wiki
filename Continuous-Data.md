@@ -99,7 +99,7 @@ hill_fit$full_model
 plot(hill_fit)
 ```
 
-![](Continuous_files/figure-gfm/run_laplace_hill3-1.png)<!-- -->
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/run_laplace_hill3-1.png)<!-- -->
 
 Notice how the \`distribution’ option controls the distribution. For the
 “hill”, “power”, and “polynomial” DR models you can choose either
@@ -114,7 +114,7 @@ exp5_fit$full_model
 plot(exp5_fit)
 ```
 
-![](Continuous_files/figure-gfm/run_laplace_exp5-1.png)<!-- -->
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/run_laplace_exp5-1.png)<!-- -->
 
 ## Benchmark Dose Types
 
@@ -133,7 +133,7 @@ hill_sd_fit$full_model
 plot(hill_sd_fit)
 ```
 
-![](Continuous_files/figure-gfm/run_laplace_hillad-1.png)<!-- -->
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/run_laplace_hillad-1.png)<!-- -->
 
 ### Standard Deviation
 
@@ -152,7 +152,7 @@ hill_sd_fit$full_model
 plot(hill_sd_fit)
 ```
 
-![](Continuous_files/figure-gfm/run_laplace_hillsd-1.png)<!-- -->
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/run_laplace_hillsd-1.png)<!-- -->
 
 ### Hybrid Deviation
 
@@ -179,7 +179,7 @@ hill_hybrid_fit$full_model
 plot(hill_hybrid_fit)
 ```
 
-![](Continuous_files/figure-gfm/run_laplace_hillhybrid-1.png)<!-- -->
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/run_laplace_hillhybrid-1.png)<!-- -->
 
 ### Relative Deviation
 
@@ -198,7 +198,7 @@ hill_rd_fit$full_model
 plot(hill_rd_fit)
 ```
 
-![](Continuous_files/figure-gfm/run_laplace_hillrd-1.png)<!-- --> Note:
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/run_laplace_hillrd-1.png)<!-- --> Note:
 The above definitions are for for increasing data, \`ToxicR’ will
 determine the direction of adversity and adjust computations
 accordingly.
@@ -270,7 +270,7 @@ figure <- ggarrange(plot(hill_sd_a_fit)+ggtitle(""),
 figure
 ```
 
-![](Continuous_files/figure-gfm/run_laplace_cprior2-1.png)<!-- -->
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/run_laplace_cprior2-1.png)<!-- -->
 
 In the above code, we didn’t need to specify the ‘model_type’ or
 ‘distribution’ because this is done implicitly when you specify the
@@ -289,7 +289,7 @@ poly_sd <- single_continuous_fit(cont_data[,"Dose"],Y,
 plot(poly_sd)
 ```
 
-![](Continuous_files/figure-gfm/run_laplace_polynomial-1.png)<!-- -->
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/run_laplace_polynomial-1.png)<!-- -->
 
 ## Model Averaging
 
@@ -322,21 +322,21 @@ plot(ma_sd_mcmc)
 #> replace the existing scale.
 ```
 
-![](Continuous_files/figure-gfm/run_laplace_MA-1.png)<!-- -->
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/run_laplace_MA-1.png)<!-- -->
 
 ``` r
 cleveland_plot(ma_sd_laplace)
 #> Warning: Removed 1 rows containing missing values (geom_vline).
 ```
 
-![](Continuous_files/figure-gfm/run_laplace_MA-2.png)<!-- -->
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/run_laplace_MA-2.png)<!-- -->
 
 ``` r
 MAdensity_plot(ma_sd_mcmc)
 #> Picking joint bandwidth of 3.32
 ```
 
-![](Continuous_files/figure-gfm/run_laplace_MA-3.png)<!-- -->
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/run_laplace_MA-3.png)<!-- -->
 
 Here, ‘cleveland_plot’ and ‘MAdensity_plot’ can be used in the same way
 as in dichotomous plot. Like the dichotomous case, we can create a prior
@@ -395,7 +395,7 @@ plot(ma_sd_mcmc_2)
 #> replace the existing scale.
 ```
 
-![](Continuous_files/figure-gfm/run_laplace_MA_3-1.png)<!-- -->
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/run_laplace_MA_3-1.png)<!-- -->
 
 ## References
 
