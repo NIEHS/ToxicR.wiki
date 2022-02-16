@@ -1,0 +1,1 @@
+![](https://github.com/wheelemw/ToxicRDocs/blob/main/Toxic-R_Web_Graphic_V13small.jpg)
