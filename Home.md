@@ -2,7 +2,7 @@
 
 The following pages describe how to install and use the ToxicR package. 
 
-For instructions on how to use the continuous model functionality, please see [this](./Continuous-Data.md) page.
+For instructions on how to use the continuous model functionality, please see [this](Continuous-Data.md) page.
 
 ## Citing ToxicR
 
