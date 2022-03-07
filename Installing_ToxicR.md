@@ -29,13 +29,14 @@ The installation will not succeed without these dependencies.
 To install ToxicR in Linux, several dependencies beyond those required in R are required. Specifically, one needs the following libraries: 
 - [nlopt](https://nlopt.readthedocs.io/en/latest/)
 - [GNU Scientific Library](https://www.gnu.org/software/gsl/).
+- [Pandoc](https://pandoc.org/)
 
 On most Linux distributions, one does not need to compile these libraries. For example, in Ubuntu, one needs to do the following in a terminal window: 
 
 ```
 sudo update 
 sudo upgrade
-sudo apt-get install libgsl-dev libnlopt-dev
+sudo apt-get install libgsl-dev libnlopt-dev pandoc
 ``` 
 
 When these dependencies are met, one needs to download the current code from [ToxicR git](https://github.com/NIEHS/ToxicR). From the command line, assuming git is installed, one types:  
