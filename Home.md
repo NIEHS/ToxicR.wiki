@@ -7,6 +7,8 @@ For instructions on how to use the continuous model functionality, please see [t
 For instructions on how to use the dichotomous model functionality, please see [this](Dichotomous) page.
 
 For a walkthrough of showing problems with traditional maximum likelihood for continuous models, please see [this](BadD) page. 
+
+For a walkthrough of showing problems with traditional maximum likelihood for dichotomous models, please see [this](DichotomousBad) page. 
  
 
 ## Citing ToxicR
