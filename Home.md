@@ -6,6 +6,9 @@ For instructions on how to use the continuous model functionality, please see [t
 
 For instructions on how to use the dichotomous model functionality, please see [this](Dichotomous) page.
 
+For a walkthrough of showing problems with traditional maximum likelihood for continuous models, please see [this](BadD) page. 
+ 
+
 ## Citing ToxicR
 
 ToxicR is built upon various methodologies that are described in the literature. As it is a constant developing package, this section will change as we add new functionality. 
