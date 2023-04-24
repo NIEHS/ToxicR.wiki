@@ -1,10 +1,4 @@
----
-title: "Dichotomous Data"
-output: html_document
-date: "2023-04-18"
----
-
-
+## When Dichotomous fits go wrong
 ```r
 library(ToxicR)
 library(knitr)

@@ -12,4 +12,4 @@
 
 - [Continuous Issues](BadD)
 
-- [Dichotomous Issues]
+- [Dichotomous Issues](DichotomousBad)
