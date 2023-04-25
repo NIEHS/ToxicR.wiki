@@ -17,6 +17,7 @@ ToxicR is built upon various methodologies that are described in the literature.
 
 ### To Cite the Package
 
+Wheeler, M.W., Lim, S., House, J.S., Shockley, K.R., Bailer, A.J., Fostel, J., Yang, L., Talley, D., Raghuraman, A., Gift, J.S. and Davis, J.A., 2023. ToxicR: A computational platform in R for computational toxicology and dose–response analyses. Computational Toxicology, 25, p.100259.
 
 ### To Cite the Dose Response Methods
 
