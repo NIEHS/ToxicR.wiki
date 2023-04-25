@@ -1,12 +1,12 @@
 
-## Continuous Data With Issues
+## Data With Issues
 
 The standard EPA workflow has problems with data where the likelihood
 is weakly identified for the model.  Unfortunately, this issue occurs with most 
 dose-response data.  The reason: we usually have 3 dose groups plus the
 background dose, and we fit dose-response models with $3+$ parameters. 
-When you have a non-linear model, there is a reasonable probability you will not
-have a well defined model!
+When you have a non-parametric model, there is a reasonable probability you will not
+have awell defined model!
 
 
 ```r
@@ -175,18 +175,18 @@ summary(MA_ORIG)
 ## Individual Model BMDS
 ## Model                                                            		 BMD (BMDL, BMDU)	Pr(M|Data)
 ## ___________________________________________________________________________________________
-## Hill Distribution: Normal                                     			2.09 (0.79 ,6.90) 	 0.365
-## Exponential-3 Distribution: Normal                            			5.53 (1.48 ,13.49) 	 0.312
-## Exponential-5 Distribution: Normal                            			4.92 (1.48 ,14.80) 	 0.152
-## Power Distribution: Normal                                    			7.74 (2.17 ,17.34) 	 0.077
-## Exponential-5 Distribution: Log-Normal                        			7.47 (2.12 ,21.77) 	 0.050
-## Exponential-3 Distribution: Log-Normal                        			8.69 (2.78 ,19.18) 	 0.043
-## Hill Distribution: Normal-NCV                                 			5.67 (1.22 ,31.89) 	 0.000
-## Exponential-3 Distribution: Normal-NCV                        			13.48 (4.17 ,42.33) 	 0.000
-## Exponential-5 Distribution: Normal-NCV                        			11.16 (3.48 ,5652.24) 	 0.000
-## Power Distribution: Normal-NCV                                			14.62 (5.87 ,31.39) 	 0.000
+## Hill Distribution: Normal                                     			2.10 (0.75 ,6.46) 	 0.365
+## Exponential-3 Distribution: Normal                            			4.95 (1.39 ,12.99) 	 0.312
+## Exponential-5 Distribution: Normal                            			4.67 (1.37 ,13.19) 	 0.152
+## Power Distribution: Normal                                    			7.50 (2.16 ,16.60) 	 0.077
+## Exponential-5 Distribution: Log-Normal                        			7.14 (2.30 ,18.30) 	 0.050
+## Exponential-3 Distribution: Log-Normal                        			8.58 (2.58 ,19.00) 	 0.043
+## Hill Distribution: Normal-NCV                                 			3.66 (0.93 ,347.11) 	 0.000
+## Exponential-3 Distribution: Normal-NCV                        			11.95 (4.06 ,33.26) 	 0.000
+## Exponential-5 Distribution: Normal-NCV                        			10.70 (3.31 ,47.56) 	 0.000
+## Power Distribution: Normal-NCV                                			13.82 (5.63 ,32.69) 	 0.000
 ## ___________________________________________________________________________________________
-## Model Average BMD: 14.62 (5.87, 31.39) 90.0% CI
+## Model Average BMD: 3.93 (1.00, 13.29) 90.0% CI
 ```
 
 ```r
@@ -201,24 +201,24 @@ summary(MA_EFSA)
 ## Individual Model BMDS
 ## Model                                                            		 BMD (BMDL, BMDU)	Pr(M|Data)
 ## ___________________________________________________________________________________________
-## Gamma-EFSA Distribution: Normal                               			8.56 (2.90 ,54.07) 	 0.241
-## LMS Distribution: Normal                                      			5.46 (1.86 ,96.05) 	 0.212
-## Hill-Aerts Distribution: Normal                               			4.94 (1.80 ,1104.76) 	 0.193
-## Exponential-Aerts Distribution: Normal                        			4.94 (1.78 ,441.19) 	 0.079
-## Inverse Exponential-Aerts Distribution: Normal                			3.95 (1.84 ,1504.71) 	 0.074
-## Lognormal-Aerts Distribution: Normal                          			4.84 (1.92 ,86.06) 	 0.072
-## LMS Distribution: Log-Normal                                  			14.74 (3.39 ,426.38) 	 0.029
-## Hill-Aerts Distribution: Log-Normal                           			16.54 (3.29 ,26216.65) 	 0.023
-## Logistic-Aerts Distribution: Normal                           			14.42 (6.64 ,28.76) 	 0.020
-## Gamma-EFSA Distribution: Log-Normal                           			12.69 (3.49 ,69.68) 	 0.012
-## Exponential-Aerts Distribution: Log-Normal                    			17.41 (3.98 ,95.44) 	 0.011
-## Probit-Aerts Distribution: Normal                             			15.01 (6.67 ,26.55) 	 0.011
-## Inverse Exponential-Aerts Distribution: Log-Normal            			17.13 (3.63 ,36821.54) 	 0.009
-## Lognormal-Aerts Distribution: Log-Normal                      			27.81 (3.57 ,430.48) 	 0.008
-## Logistic-Aerts Distribution: Log-Normal                       			19.94 (9.32 ,36.87) 	 0.003
-## Probit-Aerts Distribution: Log-Normal                         			18.71 (7.75 ,35.33) 	 0.002
+## Gamma-EFSA Distribution: Normal                               			9.26 (3.60 ,37.49) 	 0.241
+## LMS Distribution: Normal                                      			5.40 (1.82 ,148.66) 	 0.212
+## Hill-Aerts Distribution: Normal                               			5.28 (1.84 ,1294.09) 	 0.193
+## Exponential-Aerts Distribution: Normal                        			9.88 (2.41 ,278.09) 	 0.079
+## Inverse Exponential-Aerts Distribution: Normal                			4.07 (1.87 ,2741.33) 	 0.074
+## Lognormal-Aerts Distribution: Normal                          			4.06 (1.75 ,33.77) 	 0.072
+## LMS Distribution: Log-Normal                                  			17.41 (3.48 ,322.34) 	 0.029
+## Hill-Aerts Distribution: Log-Normal                           			16.61 (2.92 ,73230.75) 	 0.023
+## Logistic-Aerts Distribution: Normal                           			14.03 (6.86 ,28.12) 	 0.020
+## Gamma-EFSA Distribution: Log-Normal                           			14.30 (4.87 ,148.12) 	 0.012
+## Exponential-Aerts Distribution: Log-Normal                    			18.01 (3.99 ,80.38) 	 0.011
+## Probit-Aerts Distribution: Normal                             			14.42 (7.46 ,27.47) 	 0.011
+## Inverse Exponential-Aerts Distribution: Log-Normal            			28.04 (3.47 ,32353.36) 	 0.009
+## Lognormal-Aerts Distribution: Log-Normal                      			22.27 (3.32 ,521.71) 	 0.008
+## Logistic-Aerts Distribution: Log-Normal                       			19.92 (8.66 ,38.81) 	 0.003
+## Probit-Aerts Distribution: Log-Normal                         			21.29 (9.27 ,45.34) 	 0.002
 ## ___________________________________________________________________________________________
-## Model Average BMD: 19.94 (9.32, 36.87) 90.0% CI
+## Model Average BMD: 7.53 (2.07, 150.21) 90.0% CI
 ```
 
 We now use the models proposed by the European Food Safety Authority. Using *EFSA=FALSE* you 
