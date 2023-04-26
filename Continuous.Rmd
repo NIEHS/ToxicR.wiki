@@ -1,7 +1,7 @@
 ---
 title: "Continuous Data Example"
 author: "Matt Wheeler Ph.D."
-date: "2/15/2021"
+date: "4/26/2023"
 # bibliography: "biblo.bib" 
 #output: rmarkdown::html_vignette
 output: rmarkdown::github_document
@@ -272,6 +272,7 @@ ma_sd_laplace <- ma_continuous_fit(cont_data[,"Dose"],Y, fit_type="laplace",
                                    BMD_TYPE="sd",BMR = 0.5)
 
 plot(ma_sd_mcmc)
+summary(ma_sd_laplace)
 cleveland_plot(ma_sd_laplace)
 MAdensity_plot(ma_sd_mcmc)
 ```
