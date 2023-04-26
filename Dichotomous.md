@@ -1,7 +1,7 @@
 Dichotomous Data Example
 ================
 Matt Wheeler Ph.D.
-02/16/2022
+04/26/2023
 
 ## Basics of Toxic R Dichotomous run.
 

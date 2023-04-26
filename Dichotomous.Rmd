@@ -1,7 +1,7 @@
 ---
 title: "Dichotomous Data Example"
 author: "Matt Wheeler Ph.D."
-date: "02/16/2022"
+date: "04/26/2023"
 output: rmarkdown::github_document
 # output:
   # html_document:
