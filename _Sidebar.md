@@ -4,7 +4,7 @@
 - [Installing](Installing_ToxicR)
 
 
-## Vingette
+## Tutorials
 
 - [Continuous Models](Continuous-Data)
 
