@@ -229,7 +229,8 @@ Visually, the failure of the ML estimate to model a reasonable fit is observed i
 
 We have looked at dichotomous data, but the same problems exist with continuous data. Here, I look at a case like Example 1, where no 'intermediate' response exists. We will fit a Hill model: 
 
-$$ f(dose) = a + \frac{b\times dose^d}{c^d + dose^d} $$
+$$f(dose) = a + \frac{b\times dose^d}{c^d + dose^d}$$
+
 Like the Weibull model in example 1, $d$ is the problem parameter.  
 
 
