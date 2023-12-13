@@ -10,6 +10,8 @@
 
 - [Dichotomous Models](Dichotomous)
 
+- [Robust Inference](Example)
+
 - [Continuous Issues](BadD)
 
 - [Dichotomous Issues](DichotomousBad)
