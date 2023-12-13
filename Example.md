@@ -13,8 +13,8 @@ To illustrate what happens and what doesn't happen for Bayesian inference, I loo
 These data come from the study "The carcinogenicity of dichloroacetic acid in the male Fischer 344 rat" [[2]](#2). The nice thing about this study is there
 are five non-zero dose groups, but only two of these dose-groups are not at 100%
 response. So, we can fit the model and see what answer we would get with and 
-without these datapoints. For these data, I will use the Weibull dose-resposne 
-model, which models the probability of respons (in this case a tumor) as:
+without these datapoints. For these data, I will use the Weibull dose-response 
+model, which models the probability of response (in this case a tumor) as:
 
 $$\pi(dose) = a + (1-a)(1-\exp[-\beta\times dose^d]).$$
 
