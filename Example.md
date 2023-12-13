@@ -564,12 +564,20 @@ approach provides a superior answer.
 
 <a id="1">[1]</a> 
 Blanco, Jordi, Miquel Mulero, José L Domingo, and Domènec J Sánchez. 2012. “Gestational Exposure to BDE-99 Produces Toxicity Through Upregulation of CYP Isoforms and ROS Production in the Fetal Rat Liver.” Toxicological Sciences 127 (1): 296–302.
+
+
 <a id="2">[2]</a> 
 DeAngelo, Anthony B, F Bernard Daniel, Bernard M Most, and Greg R Olson. 1996. “The Carcinogenicity of Dichloroacetic Acid in the Male Fischer 344 Rat.” Toxicology 114 (3): 207–21.
+
+
 <a id="3">[3]</a> 
 Dunnick, June K. 1992. NTP Technical Report on Toxicity Studies of o-, m-, and p-Nitrotoluenes (Cas Nos.: 88-72-2, 99-01-1, 99-99-0) Administered in Dosed Feed to F344 n Rats and B6C3F 1 Mice. United States Department of Health; Human Services.
+
+
 <a id="4">[4]</a> 
 Ewald, Jessica, Othman Soufan, Jianguo Xia, and Niladri Basu. 2021. “FastBMD: An Online Tool for Rapid Benchmark Dose–Response Analysis of Transcriptomics Data.” Bioinformatics 37 (7): 1035–36.
+
+
 <a id="5">[5]</a> 
 Wheeler, Matthew W, Walter W Piegorsch, and Albert John Bailer. 2019. “Quantal Risk Assessment Database: A Database for Exploring Patterns in Quantal Dose-Response Data in Risk Assessment and Its Application to Develop Priors for Bayesian Dose-Response Analysis.” Risk Analysis 39 (3): 616–29.
 <div id="refs"></div>
