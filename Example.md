@@ -423,7 +423,7 @@ of values and plot it. It then compares this to the theoretical values given by 
 Here, the black dashed line represents the log-likelihood, and the red line represents the theoretical 
 value the central limit theorem predicts. Notice that one gets an approximate parabola, and the two lines are very close with $n=20.$
 
-  You should see an approximate parabola when the central limit theorem (CLT) works well.  However,  you never see a parabola in a typical Toxicology dose-response database, but you can still get reasonable approximations using a profile likelihood or other CLT based approximation. 
+  You should see an approximate parabola when the central limit theorem (CLT) works well.  However,  you never see a parabola in a typical Toxicology dose-response data set, but you can still get reasonable approximations using a profile likelihood or other CLT based approximation. 
 Note: The profile likelihood is not a get-out-of-jail-free card with the central limit theorem. Theoretically, every approximation uses the same asymptotic expansion, which implies they both "contract" (i.e., result in the inference)
 at the same rate. There are some differences in small samples, and it is easier to 
 guarantee things like $BMD \geq 0$ using the profile likelihood method.  Some methods
