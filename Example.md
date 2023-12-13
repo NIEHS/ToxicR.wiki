@@ -1,25 +1,16 @@
----
-title: "Bayesian Analysis w/ToxicR"
-output: html_document
-keep_md: true
-bibliography: biblio.bib
-date: "2023-12-13"
----
 
-
-
-# Bayesian Inference
+# Robust Bayesian Inference
 
 
 ## Removing Data Points Examples
 There has been some question about the "informative" nature of the priors used in dose-response analysis. The default prior used in ToxicR, EFSA, and the US EPA make inference more reliable. The unknown secret of maximum likelihood estimation (MLE) for dose-response is that some data sets don't inform all parameters for every model. As a result,
 inference using ML may be seen as suspect for these datasets. 
 
-To illustrate what happens and what doesn't happen for Bayesian inference, I look at datasets in [@wheeler2019quantal], which are also in the dataset ``dichotomousDR.'' One can analyze the dataset using the default Bayesian approach and the ML approach. Then, one can remove a couple of data points and look at the differences in inference. These data points are removed to intentionally make ML fail and compare the differences in the inference related to the BMD. 
+To illustrate what happens and what doesn't happen for Bayesian inference, I look at datasets in [[5]](#5), which are also in the dataset ``dichotomousDR.'' One can analyze the dataset using the default Bayesian approach and the ML approach. Then, one can remove a couple of data points and look at the differences in inference. These data points are removed to intentionally make ML fail and compare the differences in the inference related to the BMD. 
 
 ## Example 1
 
-These data come from the study "The carcinogenicity of dichloroacetic acid in the male Fischer 344 rat" [@deangelo1996]. The nice thing about this study is there
+These data come from the study "The carcinogenicity of dichloroacetic acid in the male Fischer 344 rat" [[2]](#2). The nice thing about this study is there
 are five non-zero dose groups, but only two of these dose-groups are not at 100%
 response. So, we can fit the model and see what answer we would get with and 
 without these datapoints. For these data, I will use the Weibull dose-resposne 
@@ -117,7 +108,7 @@ This issue is not only a Dichotomous/Weibull Model problem.  It occurs in
 most of the standard models.  Here we do the same thing as above for the 
 log-probit model. 
 $$\pi(dose) = a + (1-a)\Phi(b + d\times \log[dose]) $$
-In this example, we look at the data from @dunnick1992ntp, which is an NTP technical
+In this example, we look at the data from [[3]](#3), which is an NTP technical
 report. there are several dose groups that have 100% and a couple of intermediate
 dose groups. 
 
@@ -435,7 +426,7 @@ value the central limit theorem predicts. Notice that one gets an approximate pa
 Note: The profile likelihood is not a get-out-of-jail-free card with the central limit theorem. Theoretically, every approximation uses the same asymptotic expansion, which implies they both "contract" (i.e., result in the inference)
 at the same rate. There are some differences in small samples, and it is easier to 
 guarantee things like $BMD \geq 0$ using the profile likelihood method.  Some methods
-work effectively (e.g. @ewald2021fastbmd ) by using Wald based approximations (e.g. direct CLT Normal Theory), 
+work effectively (e.g. [[4]](#4)) by using Wald based approximations (e.g. direct CLT Normal Theory), 
 and this is because the theory is all based upon the same math. 
 
 
@@ -482,7 +473,7 @@ for (profile_value in seq(0.001,18,0.001)){
 }
 ```
 
-In this example, we fit the Weibull model using ML to data from @blanco2012gestational.  Here, we look at skeletal malformations in pups where the dams were exposed to 0, 0.5, 1.0, and 2.0 mg/kg per day of BDE-99.  Here, 6/8, 5/8, 7/8, and 8/8 litters contained pups with skeletal malformations.  
+In this example, we fit the Weibull model using ML to data from [[1]](#1).  Here, we look at skeletal malformations in pups where the dams were exposed to 0, 0.5, 1.0, and 2.0 mg/kg per day of BDE-99.  Here, 6/8, 5/8, 7/8, and 8/8 litters contained pups with skeletal malformations.  
 
 Unlike the previous 'deleted' data cases, this is actual data, but notice a background response and a 'high' saturated response.  This data issue causes a problem with parameter `d.'
 
@@ -504,7 +495,7 @@ the MLE occurs at 7.78. From a profile likelihood perspective, you can notice tw
 
 Using the  lowest value of d that was still numerically stable $d=0.01$ using
 double precision computer arithmetic. The profile likelihood has 
-$\beta = 0.4072,$ and we get the BMDL of less than $4.959042e-61.$ This value implies
+$\beta = 0.4072,$ and we get the BMDL of less than $4.96e-61.$ This value implies
 one molecule could increase the risk of skeletal malformation by 10% over background!
 
 
@@ -571,4 +562,14 @@ approach provides a superior answer.
 
 ## References
 
+<a id="1">[1]</a> 
+Blanco, Jordi, Miquel Mulero, José L Domingo, and Domènec J Sánchez. 2012. “Gestational Exposure to BDE-99 Produces Toxicity Through Upregulation of CYP Isoforms and ROS Production in the Fetal Rat Liver.” Toxicological Sciences 127 (1): 296–302.
+<a id="2">[2]</a> 
+DeAngelo, Anthony B, F Bernard Daniel, Bernard M Most, and Greg R Olson. 1996. “The Carcinogenicity of Dichloroacetic Acid in the Male Fischer 344 Rat.” Toxicology 114 (3): 207–21.
+<a id="3">[3]</a> 
+Dunnick, June K. 1992. NTP Technical Report on Toxicity Studies of o-, m-, and p-Nitrotoluenes (Cas Nos.: 88-72-2, 99-01-1, 99-99-0) Administered in Dosed Feed to F344 n Rats and B6C3F 1 Mice. United States Department of Health; Human Services.
+<a id="4">[4]</a> 
+Ewald, Jessica, Othman Soufan, Jianguo Xia, and Niladri Basu. 2021. “FastBMD: An Online Tool for Rapid Benchmark Dose–Response Analysis of Transcriptomics Data.” Bioinformatics 37 (7): 1035–36.
+<a id="5">[5]</a> 
+Wheeler, Matthew W, Walter W Piegorsch, and Albert John Bailer. 2019. “Quantal Risk Assessment Database: A Database for Exploring Patterns in Quantal Dose-Response Data in Risk Assessment and Its Application to Develop Priors for Bayesian Dose-Response Analysis.” Risk Analysis 39 (3): 616–29.
 <div id="refs"></div>
